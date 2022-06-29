@@ -1,0 +1,2 @@
+ejercicio 12. necesitaba interrumpir el if sin terminarlo y no recordaba bien como era asi que lo busqué. 
+https://www.digitalocean.com/community/tutorials/how-to-use-break-continue-and-pass-statements-when-working-with-loops-in-python-3-es
